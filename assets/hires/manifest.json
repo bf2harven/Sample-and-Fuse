@@ -1,0 +1,342 @@
+{
+ "methods": [
+  {
+   "key": "render",
+   "label": "Render"
+  },
+  {
+   "key": "lgtm",
+   "label": "LGTM"
+  },
+  {
+   "key": "difix",
+   "label": "Difix"
+  },
+  {
+   "key": "ours",
+   "label": "Sample&Fuse (Ours)"
+  },
+  {
+   "key": "gt",
+   "label": "Ground Truth"
+  }
+ ],
+ "sets": {
+  "4k": {
+   "name": "4K (3840\u00d72048)",
+   "caption": "DL3DV, 3840\u00d72048 targets on LGTM's protocol (2 input views). Render and Sample&Fuse use DepthSplat at 256\u00d7448 (229k Gaussians); LGTM uses its released 512\u00d7960 model. One target per scene: the one with the median gain over the render.",
+   "scenes": [
+    {
+     "id": "032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7",
+     "short": "032dee9fb0",
+     "thumb": "4k/032dee9fb0/thumb.webp",
+     "targets": [
+      {
+       "target": 7,
+       "images": {
+        "render": "4k/032dee9fb0/000007_render.webp",
+        "lgtm": "4k/032dee9fb0/000007_lgtm.webp",
+        "ours": "4k/032dee9fb0/000007_ours.webp",
+        "gt": "4k/032dee9fb0/000007_gt.webp"
+       },
+       "metrics": {
+        "render": {
+         "psnr": 26.2
+        },
+        "lgtm": {
+         "psnr": 31.81
+        },
+        "ours": {
+         "psnr": 33.82
+        }
+       },
+       "size": [
+        3840,
+        2048
+       ]
+      }
+     ]
+    },
+    {
+     "id": "0569e83fdc248a51fc0ab082ce5e2baff15755c53c207f545e6d02d91f01d166",
+     "short": "0569e83fdc",
+     "thumb": "4k/0569e83fdc/thumb.webp",
+     "targets": [
+      {
+       "target": 7,
+       "images": {
+        "render": "4k/0569e83fdc/000007_render.webp",
+        "lgtm": "4k/0569e83fdc/000007_lgtm.webp",
+        "ours": "4k/0569e83fdc/000007_ours.webp",
+        "gt": "4k/0569e83fdc/000007_gt.webp"
+       },
+       "metrics": {
+        "render": {
+         "psnr": 19.85
+        },
+        "lgtm": {
+         "psnr": 22.54
+        },
+        "ours": {
+         "psnr": 21.8
+        }
+       },
+       "size": [
+        3840,
+        2048
+       ]
+      }
+     ]
+    },
+    {
+     "id": "06da796666297fe4c683c231edf56ec00148a6a52ab5bb159fe1be31f53a58df",
+     "short": "06da796666",
+     "thumb": "4k/06da796666/thumb.webp",
+     "targets": [
+      {
+       "target": 3,
+       "images": {
+        "render": "4k/06da796666/000003_render.webp",
+        "lgtm": "4k/06da796666/000003_lgtm.webp",
+        "ours": "4k/06da796666/000003_ours.webp",
+        "gt": "4k/06da796666/000003_gt.webp"
+       },
+       "metrics": {
+        "render": {
+         "psnr": 22.78
+        },
+        "lgtm": {
+         "psnr": 27.49
+        },
+        "ours": {
+         "psnr": 27.46
+        }
+       },
+       "size": [
+        3840,
+        2048
+       ]
+      }
+     ]
+    },
+    {
+     "id": "073f5a9b983ced6fb28b23051260558b165f328a16b2d33fe20585b7ee4ad561",
+     "short": "073f5a9b98",
+     "thumb": "4k/073f5a9b98/thumb.webp",
+     "targets": [
+      {
+       "target": 5,
+       "images": {
+        "render": "4k/073f5a9b98/000005_render.webp",
+        "lgtm": "4k/073f5a9b98/000005_lgtm.webp",
+        "ours": "4k/073f5a9b98/000005_ours.webp",
+        "gt": "4k/073f5a9b98/000005_gt.webp"
+       },
+       "metrics": {
+        "render": {
+         "psnr": 16.98
+        },
+        "lgtm": {
+         "psnr": 17.79
+        },
+        "ours": {
+         "psnr": 17.22
+        }
+       },
+       "size": [
+        3840,
+        2048
+       ]
+      }
+     ]
+    },
+    {
+     "id": "0853979305f7ecb80bd8fc2c8df916410d471ef04ed5f1a64e9651baa41d7695",
+     "short": "0853979305",
+     "thumb": "4k/0853979305/thumb.webp",
+     "targets": [
+      {
+       "target": 7,
+       "images": {
+        "render": "4k/0853979305/000007_render.webp",
+        "lgtm": "4k/0853979305/000007_lgtm.webp",
+        "ours": "4k/0853979305/000007_ours.webp",
+        "gt": "4k/0853979305/000007_gt.webp"
+       },
+       "metrics": {
+        "render": {
+         "psnr": 23.63
+        },
+        "lgtm": {
+         "psnr": 28.76
+        },
+        "ours": {
+         "psnr": 27.47
+        }
+       },
+       "size": [
+        3840,
+        2048
+       ]
+      }
+     ]
+    },
+    {
+     "id": "093ef327b4e4f9d4ee52c02a354a53558a8652157fb0d58f3b4a708734afb334",
+     "short": "093ef327b4",
+     "thumb": "4k/093ef327b4/thumb.webp",
+     "targets": [
+      {
+       "target": 7,
+       "images": {
+        "render": "4k/093ef327b4/000007_render.webp",
+        "lgtm": "4k/093ef327b4/000007_lgtm.webp",
+        "ours": "4k/093ef327b4/000007_ours.webp",
+        "gt": "4k/093ef327b4/000007_gt.webp"
+       },
+       "metrics": {
+        "render": {
+         "psnr": 21.87
+        },
+        "lgtm": {
+         "psnr": 26.07
+        },
+        "ours": {
+         "psnr": 25.69
+        }
+       },
+       "size": [
+        3840,
+        2048
+       ]
+      }
+     ]
+    },
+    {
+     "id": "0a1b7c20a92c43c6b8954b1ac909fb2f0fa8b2997b80604bc8bbec80a1cb2da3",
+     "short": "0a1b7c20a9",
+     "thumb": "4k/0a1b7c20a9/thumb.webp",
+     "targets": [
+      {
+       "target": 3,
+       "images": {
+        "render": "4k/0a1b7c20a9/000003_render.webp",
+        "lgtm": "4k/0a1b7c20a9/000003_lgtm.webp",
+        "ours": "4k/0a1b7c20a9/000003_ours.webp",
+        "gt": "4k/0a1b7c20a9/000003_gt.webp"
+       },
+       "metrics": {
+        "render": {
+         "psnr": 24.35
+        },
+        "lgtm": {
+         "psnr": 30.92
+        },
+        "ours": {
+         "psnr": 32.53
+        }
+       },
+       "size": [
+        3840,
+        2048
+       ]
+      }
+     ]
+    },
+    {
+     "id": "0a485338bbdaf19ba9090b874bb36ef0599a9c9a475a382c22903cf5981c6ea6",
+     "short": "0a485338bb",
+     "thumb": "4k/0a485338bb/thumb.webp",
+     "targets": [
+      {
+       "target": 4,
+       "images": {
+        "render": "4k/0a485338bb/000004_render.webp",
+        "lgtm": "4k/0a485338bb/000004_lgtm.webp",
+        "ours": "4k/0a485338bb/000004_ours.webp",
+        "gt": "4k/0a485338bb/000004_gt.webp"
+       },
+       "metrics": {
+        "render": {
+         "psnr": 24.28
+        },
+        "lgtm": {
+         "psnr": 28.31
+        },
+        "ours": {
+         "psnr": 29.3
+        }
+       },
+       "size": [
+        3840,
+        2048
+       ]
+      }
+     ]
+    },
+    {
+     "id": "0bfdd020cf475b9c68e4b469d1d1a2d0cad303eefe8b78fb2307855afdaac8be",
+     "short": "0bfdd020cf",
+     "thumb": "4k/0bfdd020cf/thumb.webp",
+     "targets": [
+      {
+       "target": 3,
+       "images": {
+        "render": "4k/0bfdd020cf/000003_render.webp",
+        "lgtm": "4k/0bfdd020cf/000003_lgtm.webp",
+        "ours": "4k/0bfdd020cf/000003_ours.webp",
+        "gt": "4k/0bfdd020cf/000003_gt.webp"
+       },
+       "metrics": {
+        "render": {
+         "psnr": 20.93
+        },
+        "lgtm": {
+         "psnr": 22.53
+        },
+        "ours": {
+         "psnr": 23.65
+        }
+       },
+       "size": [
+        3840,
+        2048
+       ]
+      }
+     ]
+    },
+    {
+     "id": "119fd56d3797e2d349ca64ddcc5851463cd13b5974b5b2e4566ed5cf7e02e6c1",
+     "short": "119fd56d37",
+     "thumb": "4k/119fd56d37/thumb.webp",
+     "targets": [
+      {
+       "target": 3,
+       "images": {
+        "render": "4k/119fd56d37/000003_render.webp",
+        "lgtm": "4k/119fd56d37/000003_lgtm.webp",
+        "ours": "4k/119fd56d37/000003_ours.webp",
+        "gt": "4k/119fd56d37/000003_gt.webp"
+       },
+       "metrics": {
+        "render": {
+         "psnr": 24.26
+        },
+        "lgtm": {
+         "psnr": 27.31
+        },
+        "ours": {
+         "psnr": 26.49
+        }
+       },
+       "size": [
+        3840,
+        2048
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
