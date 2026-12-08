@@ -8,4 +8,4 @@ Sample&Fuse is a lightweight, backbone-agnostic rendering enhancement framework 
 
 ## Code Release
 
-Code coming soon. Stay tuned!
+Code release is pending legal approval. Stay tuned!
