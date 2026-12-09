@@ -1,6 +1,6 @@
 # Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions
 
-[Project Page](https://bf2harven.github.io/Sample-and-Fuse/) | arXiv (coming soon)
+[Project Page](https://bf2harven.github.io/Sample-and-Fuse/) | [arXiv](https://arxiv.org/abs/2612.13496) | [PDF](https://arxiv.org/pdf/2612.13496)
 
 ## Overview
 
