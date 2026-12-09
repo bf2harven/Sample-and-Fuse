@@ -84,6 +84,10 @@
       "url": "https://arxiv.org/abs/2612.13496"
     },
     {
+      "label": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.13496"
+    },
+    {
       "label": "Code",
       "url": "https://github.com/bf2harven/Sample-and-Fuse"
     }
