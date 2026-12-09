@@ -77,15 +77,15 @@
   "links": [
     {
       "label": "Paper",
-      "url": ""
+      "url": "https://arxiv.org/pdf/2612.13496"
     },
     {
       "label": "arXiv",
-      "url": ""
+      "url": "https://arxiv.org/abs/2612.13496"
     },
     {
       "label": "Code",
-      "url": ""
+      "url": "https://github.com/bf2harven/Sample-and-Fuse"
     }
   ],
   "hidden_methods": [
@@ -121,7 +121,7 @@
       ]
     }
   ],
-  "bibtex": "@article{olender2026samplefuse,\n  title   = {Sample\\&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions},\n  author  = {Olender, Aaron and Itkin, Roni and Be'ery, Ishay and Ideses, Ianir and Benaim, Sagie and Alshan, Eli},\n  journal = {arXiv preprint},\n  year    = {2026}\n}",
+  "bibtex": "@article{olender2026samplefuse,\n  title   = {Sample\\&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions},\n  author  = {Olender, Aaron and Itkin, Roni and Be'ery, Ishay and Ideses, Ianir and Benaim, Sagie and Alshan, Eli},\n  journal = {arXiv preprint arXiv:2612.13496},\n  year    = {2026}\n}",
   "results": {
     "views": [
       2,
