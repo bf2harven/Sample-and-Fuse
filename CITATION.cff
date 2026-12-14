@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below."
+title: "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions"
+authors:
+  - {family-names: Olender, given-names: Aaron}
+  - {family-names: Itkin, given-names: Roni}
+  - {family-names: "Be'ery", given-names: Ishay}
+  - {family-names: Ideses, given-names: Ianir}
+  - {family-names: Benaim, given-names: Sagie}
+  - {family-names: Alshan, given-names: Eli}
+url: "https://bf2harven.github.io/Sample-and-Fuse/"
+repository-code: "https://github.com/bf2harven/Sample-and-Fuse"
+keywords:
+  - 3D Gaussian Splatting
+  - feed-forward 3DGS
+  - novel view synthesis
+  - sparse-view reconstruction
+  - render enhancement
+preferred-citation:
+  type: article
+  title: "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions"
+  authors:
+    - {family-names: Olender, given-names: Aaron}
+    - {family-names: Itkin, given-names: Roni}
+    - {family-names: "Be'ery", given-names: Ishay}
+    - {family-names: Ideses, given-names: Ianir}
+    - {family-names: Benaim, given-names: Sagie}
+    - {family-names: Alshan, given-names: Eli}
+  journal: "arXiv preprint arXiv:2612.13496"
+  year: 2026
+  identifiers:
+    - {type: other, value: "arXiv:2612.13496", description: "arXiv identifier"}
+  url: "https://arxiv.org/abs/2612.13496"
